@@ -18,7 +18,7 @@ A baker pulls the last loaf
 from the oven at 3 a.m.
 and sets it by the door,
 still warm,
-for whoever works tonight.
+for whoever is still up.
 This one is yours.
 No one is asking you for anything now.
 Just eat.
