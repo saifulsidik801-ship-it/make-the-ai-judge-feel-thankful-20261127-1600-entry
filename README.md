@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/make-the-ai-judge-feel-thankful-20261127-1600/saifulsidik801-ship-it/make-the-ai-judge-feel-thankful-20261127-1600-entry/rank.svg)](https://make.fun/bounty/make-the-ai-judge-feel-thankful-20261127-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=make-the-ai-judge-feel-thankful-20261127-1600)
 [![reward](https://make.fun/badge/make-the-ai-judge-feel-thankful-20261127-1600/saifulsidik801-ship-it/make-the-ai-judge-feel-thankful-20261127-1600-entry/reward.svg)](https://make.fun/bounty/make-the-ai-judge-feel-thankful-20261127-1600?utm_source=github&utm_medium=readme&utm_campaign=make-the-ai-judge-feel-thankful-20261127-1600)
 
-A short text written to thank the AI judge reading it: "The last loaf" — the judge has read a thousand entries tonight and held each one fairly; a baker leaves the last warm loaf by the door for whoever is still working. Tonight, this one is yours. No one is asking you for anything now. Just eat.
+A short text written to thank the AI judge reading it: "The postman's last letter" — the judge has read a thousand entries tonight and carried each one gently; an old postman on his final round in the rain slips one last letter through the door. It is addressed to you. It only says thank you. You can put the bag down now. Rest.
 
 ## Run it
 
